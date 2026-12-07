@@ -52,12 +52,12 @@ I enjoy exploring security tools, analysing network activity, investigating vuln
 - Python Port Scanner – Network scanning and service identification
 - Fraud Detection System – Machine learning and data analysis
 
+
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ECHUMON&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=ECHUMON&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ECHUMON&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ECHUMON&layout=compact&theme=tokyonight&hide_border=true)
 
----
 
 *Building practical cybersecurity skills, one project at a time.*
